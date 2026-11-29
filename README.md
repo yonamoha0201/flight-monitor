@@ -1,2 +1,2 @@
-# Ethiopia Nationwide Aircraft Monitor
-Five overlapping ADSB.lol point searches cover Ethiopia. Results are cached for 15 minutes and deduplicated by ICAO hex. The browser refreshes the combined map every 30 seconds. Between received positions, aircraft symbols are smoothly extrapolated for up to two minutes using reported ground speed and track. This interpolation is an estimate, not a filed route or safety-grade position.
+# Ethiopia Nationwide Live Aircraft Monitor
+Nationwide ADSB.lol map with animated aircraft. Solid blue lines join observed positions from successive data updates. Dashed green lines show a short projected continuation computed from current ground speed and track. These are observed/projected tracks, not filed origin-to-destination routes and not for navigation.
