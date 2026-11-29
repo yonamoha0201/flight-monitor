@@ -1,2 +1,2 @@
-# Flight Monitor — ADSB.lol edition
-The browser calls /api/aircraft on the same Worker. The Worker requests ADSB.lol /v2/point/{lat}/{lon}/{radius} with a descriptive User-Agent. Radius is capped at 250 nautical miles.
+# Ethiopia Nationwide Aircraft Monitor
+Five overlapping ADSB.lol point searches cover Ethiopia. Results are cached for 15 minutes and deduplicated by ICAO hex. The browser refreshes the combined map every 30 seconds. Between received positions, aircraft symbols are smoothly extrapolated for up to two minutes using reported ground speed and track. This interpolation is an estimate, not a filed route or safety-grade position.
