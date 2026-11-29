@@ -1,0 +1,1 @@
+{"name":"flight-monitor","private":true,"devDependencies":{"wrangler":"latest"},"scripts":{"deploy":"wrangler deploy"}}
